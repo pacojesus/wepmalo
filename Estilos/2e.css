@@ -1,0 +1,74 @@
+/* Estilp del titulo principal de arriba */
+#principal {
+	
+	/* Tamaño de letra */
+	font-size: 50px;
+	/* Fondo de letra */
+	background-color:#047d73;
+	/* Color de letra*/
+	color:#a7faf3;
+	text-align: center;
+	background-image: url("Imagenes/.jpeg");
+
+}
+
+
+/* Atributo id */
+
+#mitexto {
+		/* Tamaño de letra */
+		font-size: 35px;
+		/* Fondo de letra */
+		/* Color de letra*/
+		color:#99f799;
+		text-align: center;
+		
+	}
+
+/* Atributo class */
+
+#mitexto2 {
+		/* Tamaño de letra */
+		font-size: 60px;
+		/* Fondo de letra */
+		/* Color de letra*/
+		color:#f74336;
+		text-align: center;
+		
+	}
+
+
+
+#segundo {
+	
+	/* Tamaño de letra */
+	font-size: 50px;
+	/* Fondo de letra */
+	
+	/* Color de letra*/
+	color:#33ff00;
+	text-align: center;
+
+}
+
+#cambio {
+	font-family: Verdana, sans-serif;
+	font-size: 22px;
+	color: #faf446;
+	}
+
+
+html {
+  background-color: #8a1946;
+}
+
+html {
+  background-color: #ff0080;
+}
+
+#imagen {
+	  	width: 30%;
+		border-image-slice: 29;
+		border-image-repeat: stretch;
+		box-shadow: rgb(150,150,150) 10px 10px 20px 10px;
+	}
